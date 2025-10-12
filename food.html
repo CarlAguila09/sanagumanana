@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food & Delicacies of Ilocos Sur</title>
+  <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Verdana&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #FFF8F0;
+      font-family: 'Verdana', sans-serif;
+      color: #333;
+    }
+
+    .header {
+      background-image: url('images/food_header.gif'); 
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 200px; 
+      width: 100%;
+    }
+
+    .food-section {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 30px;
+    }
+
+    .food-card {
+      background-color: #fff;
+      border: 3px solid darkgreen;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .food-card:hover {
+      transform: scale(1.02);
+    }
+
+    .carousel {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      height: 190px;
+    }
+
+    .carousel-images {
+      display: flex;
+      animation: slide 10s infinite;
+    }
+
+    .carousel-images img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      33% { transform: translateX(-100%); }
+      66% { transform: translateX(-200%); }
+      100% { transform: translateX(0); }
+    }
+
+    .food-card h2 {
+      color: darkgreen;
+      font-family: 'Georgia', serif;
+      margin: 15px;
+      font-size: 22px;
+    }
+
+    .food-card p {
+      padding: 0 15px 20px;
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    .highlight {
+      background-color: lightyellow;
+      text-align: center;
+      padding: 30px 20px;
+      font-family: 'Georgia', serif;
+      font-size: 22px;
+      color: darkgreen;
+      max-width: 1000px;
+      margin: 40px auto;
+      border-radius: 10px;
+    }
+
+    .back-btn {
+      display: block;
+      margin: 30px auto 60px;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 12px 24px;
+      background-color: darkgreen;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #0b5e0b;
+    }
+
+    @media (max-width: 600px) {
+      .carousel {
+        height: auto;
+      }
+
+      .carousel-images {
+        animation: none;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+      }
+
+      .carousel-images img {
+        scroll-snap-align: start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header"></div>
+
+  <section class="food-section">
+
+    <div class="food-card">
+      <div class="carousel">
+        <div class="carousel-images">
+          <img src="images/empanada1.png" alt="Vigan Empanada 1">
+          <img src="images/empanada2.png" alt="Vigan Empanada 2">
+          <img src="images/empanada3.png" alt="Vigan Empanada 3">
+        </div>
+      </div>
+      <h2>🥟 Vigan Empanada</h2>
+      <p>A <b>crispy orange pastry</b> stuffed with green papaya, mung beans, egg, and longganisa. Best enjoyed freshly fried with <b>sukang Iloko</b>.</p>
+    </div>
+
+    <div class="food-card">
+      <div class="carousel">
+        <div class="carousel-images">
+          <img src="images/longganisa1.png" alt="Vigan Longganisa 1">
+          <img src="images/longganisa2.png" alt="Vigan Longganisa 2">
+          <img src="images/longganisa3.png" alt="Vigan Longganisa 3">
+        </div>
+      </div>
+      <h2>🌭 Vigan Longganisa</h2>
+      <p>Famous for its <b>garlicky and tangy flavor</b>, this bite-sized sausage is a breakfast favorite, usually paired with garlic rice and fried egg.</p>
+    </div>
+
+    <div class="food-card">
+      <div class="carousel">
+        <div class="carousel-images">
+          <img src="images/bagnet1.png" alt="Bagnet 1">
+          <img src="images/bagnet2.png" alt="Bagnet 2">
+          <img src="images/bagnet3.png" alt="Bagnet 3">
+        </div>
+      </div>
+      <h2>🍖 Bagnet</h2>
+      <p>Known as the <b>crispy pork belly king</b>, Bagnet is deep-fried until golden and crunchy. Best enjoyed with <b>bagoong or fresh tomatoes</b>.</p>
+    </div>
+
+    <div class="food-card">
+      <div class="carousel">
+        <div class="carousel-images">
+          <img src="images/okoy1.png" alt="Okoy 1">
+          <img src="images/okoy2.png" alt="Okoy 2">
+          <img src="images/okoy3.png" alt="Okoy 3">
+        </div>
+      </div>
+      <h2>🍤 Okoy</h2>
+      <p>A <b>crispy shrimp fritter</b> mixed with sweet potato or squash. Deep-fried to golden perfection and eaten with vinegar dip.</p>
+    </div>
+
+    <div class="food-card">
+      <div class="carousel">
+        <div class="carousel-images">
+          <img src="images/tinubong1.png" alt="Tinubong 1">
+          <img src="images/tinubong2.png" alt="Tinubong 2">
+          <img src="images/tinubong3.png" alt="Tinubong 3">
+        </div>
+      </div>
+      <h2>🥥 Tinubong</h2>
+      <p>A unique <b>sweet delicacy</b> cooked inside bamboo tubes, made of glutinous rice, coconut, and sugar. A festive treat!</p>
+    </div>
+
+    <div class="food-card">
+      <div class="carousel">
+        <div class="carousel-images">
+          <img src="images/sinanglao1.png" alt="Sinanglao 1">
+          <img src="images/sinanglao2.png" alt="Sinanglao 2">
+          <img src="images/sinanglao3.png" alt="Sinanglao 3">
+        </div>
+      </div>
+      <h2>🍲 Sinanglao</h2>
+      <p>A traditional <b>Ilocano beef soup</b> flavored with bile and spices. Perfect as a hearty breakfast or comforting meal on a rainy day.</p>
+    </div>
+
+  </section>
+
+  <div class="highlight">
+    🌿 Every bite in Ilocos Sur is a <b>celebration of heritage and flavor</b>.  
+    Experience the rich culinary traditions that define Ilocano pride. 🌿
+  </div>
+
+</body>
+</html>

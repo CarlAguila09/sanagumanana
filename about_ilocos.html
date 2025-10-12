@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Ilocos Sur</title>
+    <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Verdana&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #FFF8F0;
+            font-family: 'Verdana', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header section */
+        .header {
+            background-image: url('images/about_header.gif');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 200px; 
+            width: 100%;
+        }
+
+        .header h1 {
+            font-family: 'Georgia', serif;
+            font-size: 48px;
+            margin: 0;
+        }
+
+        .header p {
+            color: lightyellow;
+            font-size: 24px;
+            font-style: italic;
+            margin-top: 10px;
+        }
+
+        .content {
+            max-width: 1200px;
+            margin: 30px auto;
+            display: flex;
+            gap: 20px;
+            background-color: white;
+            border: 3px solid darkgreen;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .left { width: 60%; }
+        .right { width: 40%; background-color: #F0FFF0; padding: 20px; border-radius: 8px; text-align: center; }
+
+        .left h2, .right h2 { font-family: 'Georgia', serif; }
+        .left h2 { color: darkgreen; }
+        .right h2 { color: darkred; }
+
+        .left p { text-align: justify; line-height: 1.6; }
+
+        .facts-table { width: 100%; margin-top: 20px; }
+        .facts-table td { padding: 8px; font-size: 16px; }
+
+        .vigan-img {
+            width: 260px;
+            height: 180px;
+            border: 3px solid darkgreen;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        .vigan-caption { margin-top: 8px; font-size: 14px; color: darkgreen; }
+
+        .highlight-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            background-color: lightyellow;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .highlight-section p {
+            font-family: 'Georgia', serif;
+            font-size: 22px;
+            color: darkred;
+        }
+
+        .back-button {
+            display: block;
+            margin: 30px auto;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 12px 24px;
+            background-color: rgb(0, 139, 23);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-button:hover { background-color: darkgreen; }
+
+        @media screen and (max-width: 768px) {
+            .content { flex-direction: column; }
+            .left, .right { width: 100%; }
+            .vigan-img { width: 100%; height: auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header"></div>
+
+    <div class="content">
+        <div class="left">
+            <h2>🌍 Overview</h2>
+            <p><b>Ilocos Sur</b> is a province located in the <b>Ilocos Region, Northern Luzon</b>. Its capital, <b>Vigan City</b>, is a UNESCO World Heritage Site, known for its preserved <b>Spanish colonial and Asian architecture</b>. The province is celebrated for its <b>heritage villages, vibrant food culture, colorful festivals, and stunning natural landscapes</b>.</p>
+
+            <h2>📜 History</h2>
+            <p>Founded in <b>1572</b> by Spanish conquistador <b>Juan de Salcedo</b>, Ilocos Sur became a key center of Spanish rule in Northern Luzon. Vigan is one of the few towns in Asia that retains its authentic <b>cobblestone streets, ancestral houses, and colonial charm</b>.</p>
+
+            <h2>🎭 Culture & Traditions</h2>
+            <p>Ilocanos are known for being <b>industrious, thrifty, and deeply rooted in tradition</b>. The province celebrates grand festivals such as the <b>Viva Vigan Binatbatan Festival of the Arts</b> and the <b>Kannawidan Ylocos Festival</b>. Traditional crafts like <b>Abel Iloco weaving</b> and <b>Burnay jar-making</b> continue to thrive as symbols of heritage.</p>
+        </div>
+
+        <div class="right">
+            <h2>⭐ Quick Facts</h2>
+            <table class="facts-table">
+                <tr><td>📍 <b>Region:</b> Ilocos Region (Region I)</td></tr>
+                <tr><td>🏛 <b>Capital:</b> Vigan City</td></tr>
+                <tr><td>🗣 <b>Language:</b> Ilocano, Filipino, English</td></tr>
+                <tr><td>👥 <b>Population:</b> 700,000+</td></tr>
+                <tr><td>🏖 <b>Famous For:</b> Calle Crisologo, Bagnet, Longganisa</td></tr>
+            </table>
+            <img src="images/vigan_about.png" alt="Calle Crisologo, Vigan City" class="vigan-img">
+            <div class="vigan-caption"><i>Calle Crisologo, Vigan City</i></div>
+        </div>
+    </div>
+
+    <div class="highlight-section">
+        <p>✨ Ilocos Sur is a timeless destination where <b>history, culture, and nature</b> blend into one unforgettable journey. ✨</p>
+    </div>
+
+</body>
+</html>

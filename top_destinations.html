@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Top Destinations in Ilocos Sur</title>
+    <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Verdana&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #FFF8F0;
+            font-family: 'Verdana', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-image: url('images/top_destinations-header.gif');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 200px; 
+            width: 100%;
+        }
+
+        .destination-section {
+            max-width: 1200px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            padding: 0 20px;
+        }
+
+        .destination-card {
+            background-color: #FFFAFA;
+            border: 3px solid darkred;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .destination-card h2 {
+            color: darkred;
+            font-family: 'Georgia', serif;
+            margin-top: 15px;
+        }
+
+        .destination-card p {
+            text-align: justify;
+            line-height: 1.6;
+        }
+
+        .image-carousel {
+            position: relative;
+            width: 100%;
+            max-width: 280px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .carousel-images {
+            display: flex;
+            animation: slide 10s infinite;
+        }
+
+        .carousel-images img {
+            width: 280px;
+            height: 180px;
+            border: 2px solid darkred;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        @keyframes slide {
+            0% { transform: translateX(0); }
+            33% { transform: translateX(-290px); }
+            66% { transform: translateX(-580px); }
+            100% { transform: translateX(0); }
+        }
+
+        .highlight-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            background-color: lightyellow;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            font-family: 'Georgia', serif;
+            font-size: 22px;
+            color: darkred;
+        }
+
+        .back-button {
+            display: block;
+            margin: 30px auto 60px;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 12px 24px;
+            background-color: darkred;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: #990000;
+        }
+
+        @media screen and (max-width: 600px) {
+            .carousel-images img {
+                width: 100%;
+                height: auto;
+            }
+
+            .carousel-images {
+                animation: none;
+                overflow-x: scroll;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header"></div>
+
+    <div class="destination-section">
+
+        <div class="destination-card">
+            <div class="image-carousel">
+                <div class="carousel-images">
+                    <img src="images/vigan1.png" alt="Calle Crisologo 1">
+                    <img src="images/vigan2.png" alt="Calle Crisologo 2">
+                    <img src="images/vigan3.png" alt="Calle Crisologo 3">
+                </div>
+            </div>
+            <h2>🏛 Calle Crisologo (Vigan)</h2>
+            <p>A <b>UNESCO World Heritage Site</b> renowned for its preserved <b>Spanish colonial houses, cobblestone streets, 
+            and heritage shops</b>. Walking here feels like stepping back in time.</p>
+        </div>
+
+        <div class="destination-card">
+            <div class="image-carousel">
+                <div class="carousel-images">
+                    <img src="images/bantay_church1.png" alt="Bantay Church 1">
+                    <img src="images/bantay_church2.png" alt="Bantay Church 2">
+                    <img src="images/bantay_church3.png" alt="Bantay Church 3">
+                </div>
+            </div>
+            <h2>⛪ Bantay Church & Bell Tower</h2>
+            <p>Built in <b>1590</b>, this historic landmark offers breathtaking views of Vigan. A true symbol of faith and resilience, filled with centuries-old stories.</p>
+        </div>
+
+        <div class="destination-card">
+            <div class="image-carousel">
+                <div class="carousel-images">
+                    <img src="images/baluarte1.png" alt="Baluarte Zoo 1">
+                    <img src="images/baluarte2.png" alt="Baluarte Zoo 2">
+                    <img src="images/baluarte3.png" alt="Baluarte Zoo 3">
+                </div>
+            </div>
+            <h2>🦁 Baluarte Zoo</h2>
+            <p>A fun-filled <b>family attraction</b> that features animals, gardens, and a wildlife conservation museum. Perfect for both kids and adults.</p>
+        </div>
+
+        <div class="destination-card">
+            <div class="image-carousel">
+                <div class="carousel-images">
+                    <img src="images/pinsal1.png" alt="Pinsal Falls 1">
+                    <img src="images/pinsal2.png" alt="Pinsal Falls 2">
+                    <img src="images/pinsal3.png" alt="Pinsal Falls 3">
+                </div>
+            </div>
+            <h2>💦 Pinsal Falls</h2>
+            <p>The <b>largest waterfall</b> in Ilocos Sur, located in Santa Maria. A natural wonder that’s ideal for picnics, swimming, and nature escapades.</p>
+        </div>
+
+        <div class="destination-card">
+            <div class="image-carousel">
+                <div class="carousel-images">
+                    <img src="images/sta_maria1.png" alt="Sta. Maria Church 1">
+                    <img src="images/sta_maria2.png" alt="Sta. Maria Church 2">
+                    <img src="images/sta_maria3.png" alt="Sta. Maria Church 3">
+                </div>
+            </div>
+            <h2>🙏 Sta. Maria Church</h2>
+            <p>A <b>UNESCO World Heritage Site</b> standing proudly on a hill. Surrounded by stone walls, it reflects both faith and defense during the Spanish era.</p>
+        </div>
+
+        <div class="destination-card">
+            <div class="image-carousel">
+                <div class="carousel-images">
+                    <img src="images/heritage1.png" alt="Heritage Village 1">
+                    <img src="images/heritage2.png" alt="Heritage Village 2">
+                    <img src="images/heritage3.png" alt="Heritage Village 3">
+                </div>
+            </div>
+            <h2>🏘 Heritage Village</h2>
+            <p>A cultural gem where you’ll find <b>antique shops, kalesas (horse-drawn carriages), and traditional crafts</b>. A true living museum of Filipino heritage.</p>
+        </div>
+
+    </div>
+
+    <div class="highlight-section">
+        ✨ Every corner of Ilocos Sur tells a <b>story of history, faith, and beauty</b>. 
+        Explore its top destinations and experience the charm of the past blended with nature’s wonders. ✨
+    </div>
+
+</body>
+</html>
